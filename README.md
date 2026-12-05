@@ -1,1 +1,31 @@
+
 # AI-learningnote
+
+Welcome to my GitHub learning journey!
+
+## About Me
+- Graduate student in Materials Engineering
+- Learning GitHub, Python and Artificial Intelligence
+- Interested in AI applications in scientific research
+
+## Learning Goals
+- Git and GitHub
+- Python programming
+- AI tools and AI Agents
+- Data analysis and visualization
+
+## Research Interests
+- Phase Change Materials (PCM)
+- PEG1500
+- Supercooling reduction
+- DSC data analysis
+
+## Projects
+My learning projects and research-related tools will be documented here.
+
+## Progress
+- [x] Create GitHub account
+- [x] Create first repository
+- [ ] Learn Git basics
+- [ ] Learn Python
+- [ ] Explore AI open-source projects
