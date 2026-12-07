@@ -44,3 +44,17 @@ This update was made locally on Windows.
 
 Learning Git and GitHub step by step.
 
+\## Git Branch Practice
+
+
+
+This section was created on practice-branch.
+
+
+
+Learning how to use Git branches to manage project development.
+
+
+
+Future goal: Develop Python tools for PEG1500 DSC data analysis.
+
