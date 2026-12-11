@@ -62,4 +62,5 @@ Future goal: Develop Python tools for PEG1500 DSC data analysis.
 
 This section was added on GitHub to practice Git Fetch and Pull.
 This line was added locally to practice Git Push.
-Local Git Push practice completed successfully.
+Local version: I am practicing Git merge conflicts.
+
